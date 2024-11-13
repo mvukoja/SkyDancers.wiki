@@ -1,14 +1,10 @@
-| Rev. | Opis promjene/dodatka | Autori  | Datum      |
-| ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Napravljen predložak  |Ime člana| 30.10.2023 |
-|  0.2 |                       |         |            |
-|      |                       |         |            |
-
-
-* ovo treba biti vidljivo u samoj dinamici promjena repozitorija
-
-> Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima.  Štoviše, odbačene promjene također su uključene u povijest promjena.
->
-> Zašto? Olakšano praćenje ključnim dionicima. 
->
-> 
+| Rev.  | Opis promjene/dodatka          | Autori            | Datum       |
+| :---- | :----------------------------- | :---------------- | :---------- |
+| 0.1   | Napravljen predložak           | Mario Vukoja      | 25.10.2024. |
+| 0.2   | Dodana analiza zahtjeva        | Leonardo Klišanić | 31.10.2024. |
+| 0.3   | Dodani obrasci uporabe         | Fani Jurak        | 2.11.2024.  |
+| 0.4   | Dodani sekvencijski dijagrami  | Fani Jurak        | 6.11.2024.  |
+| 0.5   | Dodani opis projekta           | Leonardo Klišanić | 9.11.2024.  |
+| 0.6   | Dodan opis baze podataka       | Katarina Bubalo   | 10.11.2024. |
+| 0.6.1 | Dodan opis arhitekture sustava | Leonardo Klišanić | 11.11.2024. |
+| 0.7   | Dodan prikaz aktivnosti grupe  | Leonardo Klišanić | 13.11.2024. |
