@@ -5,13 +5,13 @@
 ##### Tim: 
 | Ime člana | Područje rada | 
 |----------|----------|
-| Barbara Glavina | Baza podataka, frontend | 
-| Katarina Bubalo | Baza podataka, frontend | 
-| Fani Jurak | Frontend | 
-| Luka Malešević | Backend | 
+| Barbara Glavina | Frontend | 
+| Katarina Bubalo | Dokumentacija | 
+| Fani Jurak | Dokumentacija | 
+| Luka Malešević | Frontend | 
 | Antonio Šimić | Frontend | 
-| Leonardo Klišanić | Backend, frontend | 
-| Mario Vukoja | Backend | 
+| Leonardo Klišanić | Dokumentacija | 
+| Mario Vukoja | Full stack | 
 
 ##### Nastavnik: Vlado Sruk
 
