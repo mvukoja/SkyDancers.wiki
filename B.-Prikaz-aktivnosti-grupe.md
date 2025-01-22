@@ -82,31 +82,31 @@ _**Kontinuirano osvježavanje**_
 
 |                                  | Barbara Glavina | Katarina Bubalo | Fani Jurak | Luka Malešević | Antonio Šimić | Leonardo Klišanić | Mario Vukoja |
 | -------------------------------- | --------------- | --------------- | ---------- | -------------- | ------------- | ----------------- | ------------ |
-| Upravljanje projektom            | 15 sati         | 14 sati         | 13 sati    | 15 sati        | 15 sati       | 13 sati           | 16 sati      |
-| Opis projektnog zadatka          | 9 sati          | 9 sati          | 9 sati     | 9 sati         | 10 sati       | 9 sati            | 9 sati       |
-| Funkcionalni zahtjevi            | 11 sati         | 11 sati         | 17 sati    | 11 sati        | 12 sati       | 15 sati           | 11 sati      |
-| Opis pojedinih obrazaca          | 11 sati         | 12 sati         | 15 sati    | 12 sati        | 13 sati       | 13 sati           | 12 sati      |
-| Dijagram obrazaca                | 11 sati         | 12 sati         | 14 sati    | 12 sati        | 12 sati       | 12 sati           | 11 sati      |
-| Sekvencijski dijagrami           | 10 sati         | 10 sati         | 17 sati    | 10 sati        | 11 sati       | 10 sati           | 10 sati      |
-| Opis ostalih zahtjeva            | 12 sati         | 12 sati         | 12 sati    | 12 sati        | 13 sati       | 12 sati           | 12 sati      |
-| Arhitektura i dizajn sustava     | 14 sati         | 14 sati         | 13 sati    | 13 sati        | 15 sati       | 12 sati           | 16 sati      |
-| Baza podataka                    | 15 sati         | 10 sati         | 10 sati    | 9 sati         | 10 sati       | 11 sati           | 12 sati      |
-| Dijagram razreda                 | 12 sati         | 12 sati         | 12 sati    | 12 sati        | 13 sati       | 12 sati           | 12 sati      |
-| Dijagram stanja                  | 12 sati         | 12 sati         | 12 sati    | 12 sati        | 13 sati       | 12 sati           | 12 sati      |
-| Dijagram aktivnosti              | 12 sati         | 12 sati         | 12 sati    | 12 sati        | 13 sati       | 12 sati           | 12 sati      |
-| Dijagram komponenti              | 12 sati         | 12 sati         | 12 sati    | 12 sati        | 13 sati       | 12 sati           | 12 sati      |
-| Korištene tehnologije i alati    | 10 sati         | 10 sati         | 10 sati    | 10 sati        | 11 sati       | 10 sati           | 10 sati      |
-| Ispitivanje programskog rješenja | 9 sati          | 9 sati          | 9 sati     | 9 sati         | 10 sati       | 9 sati            | 9 sati       |
-| Dijagram razmještaja             | 9 sati          | 9 sati          | 9 sati     | 9 sati         | 10 sati       | 9 sati            | 9 sati       |
-| Upute za puštanje u pogon        | 9 sati          | 9 sati          | 9 sati     | 9 sati         | 10 sati       | 9 sati            | 9 sati       |
-| Dnevnik sastajanja               | 9 sati          | 9 sati          | 9 sati     | 9 sati         | 10 sati       | 10 sati           | 9 sati       |
-| Zaključak i budući rad           | 9 sati          | 9 sati          | 9 sati     | 9 sati         | 10 sati       | 10 sati           | 9 sati       |
-| Popis literature                 | 9 sati          | 9 sati          | 9 sati     | 9 sati         | 10 sati       | 10 sati           | 9 sati       |
-| Izradu aplikacije                | 17 sati         | 15 sati         | 12 sati    | 17 sati        | 10 sati       | 11 sati           | 9 sati       |
-| Izrada početne stranice          | 12 sati         | 12 sati         | 12 sati    | 12 sati        | 13 sati       | 12 sati           | 12 sati      |
-| Izrada baze podataka             | 12 sati         | 12 sati         | 12 sati    | 12 sati        | 13 sati       | 12 sati           | 12 sati      |
-| Spajanje s bazom podataka        | 2 sata          | 2 sata          | 2 sata     | 2 sata         | 2 sata        | 2 sata            | 2 sata       |
-| Izrada prezentacije              | 1 sat           | 1 sat           | 1 sat      | 1 sat          | 1 sat         | 1 sat             | 1 sat        |
+| Upravljanje projektom            | 15 sati         | 15 sati         | 13 sati    | 15 sati        | 15 sati       | 13 sati           | 16 sati      |
+| Opis projektnog zadatka          | 2 sata          | 2 sata         | 9 sati     | 9 sati         | 10 sati       | 9 sati            | 9 sati       |
+| Funkcionalni zahtjevi            | 1 sat           | 1 sat         | 17 sati    | 11 sati        | 12 sati       | 15 sati           | 11 sati      |
+| Opis pojedinih obrazaca          | 0 sati          | 0 sati         | 15 sati    | 12 sati        | 13 sati       | 13 sati           | 12 sati      |
+| Dijagram obrazaca                | 0 sati          | 0 sati         | 14 sati    | 12 sati        | 12 sati       | 12 sati           | 11 sati      |
+| Sekvencijski dijagrami           | 0 sati         | 0 sati         | 17 sati    | 10 sati        | 11 sati       | 10 sati           | 10 sati      |
+| Opis ostalih zahtjeva            | 1 sat           | 1 sat         | 12 sati    | 12 sati        | 13 sati       | 12 sati           | 12 sati      |
+| Arhitektura i dizajn sustava     | 0 sat           | 5 sati         | 13 sati    | 13 sati        | 15 sati       | 12 sati           | 16 sati      |
+| Baza podataka                    | 0 sati         | 10 sati         | 10 sati    | 9 sati         | 10 sati       | 11 sati           | 12 sati      |
+| Dijagram razreda                 | 0 sati         | 0 sati         | 12 sati    | 12 sati        | 13 sati       | 12 sati           | 12 sati      |
+| Dijagram stanja                  | 0 sati         | 0 sati         | 12 sati    | 12 sati        | 13 sati       | 12 sati           | 12 sati      |
+| Dijagram aktivnosti              | 0 sati         | 0 sati         | 12 sati    | 12 sati        | 13 sati       | 12 sati           | 12 sati      |
+| Dijagram komponenti              | 0 sati         | 0 sati         | 12 sati    | 12 sati        | 13 sati       | 12 sati           | 12 sati      |
+| Korištene tehnologije i alati    | 0 sati         | 1 sat         | 10 sati    | 10 sati        | 11 sati       | 10 sati           | 10 sati      |
+| Ispitivanje programskog rješenja | 0 sati          | 0 sati          | 9 sati     | 9 sati         | 10 sati       | 9 sati            | 9 sati       |
+| Dijagram razmještaja             | 0 sati          | 0 sati          | 9 sati     | 9 sati         | 10 sati       | 9 sati            | 9 sati       |
+| Upute za puštanje u pogon        | 0 sati          | 0 sati          | 9 sati     | 9 sati         | 10 sati       | 9 sati            | 9 sati       |
+| Dnevnik sastajanja               | 0 sati          | 0 sati          | 9 sati     | 9 sati         | 10 sati       | 10 sati           | 9 sati       |
+| Zaključak i budući rad           | 0 sati          | 0 sati          | 9 sati     | 9 sati         | 10 sati       | 10 sati           | 9 sati       |
+| Popis literature                 | 0 sati          | 0 sati          | 9 sati     | 9 sati         | 10 sati       | 10 sati           | 9 sati       |
+| Izradu aplikacije                | 30 sati         | 0 sati         | 12 sati    | 17 sati        | 10 sati       | 11 sati           | 9 sati       |
+| Izrada početne stranice          | 10 sati         | 0 sati         | 12 sati    | 12 sati        | 13 sati       | 12 sati           | 12 sati      |
+| Izrada baze podataka             | 1 sat           | 8 sati         | 12 sati    | 12 sati        | 13 sati       | 12 sati           | 12 sati      |
+| Spajanje s bazom podataka        | 2 sata          | 1 sat         | 2 sata     | 2 sata         | 2 sata        | 2 sata            | 2 sata       |
+| Izrada prezentacije              | 0 sat           | 5 sati           | 1 sat      | 1 sat          | 1 sat         | 1 sat             | 1 sat        |
 
 # Dijagram pregleda promjena 
 
