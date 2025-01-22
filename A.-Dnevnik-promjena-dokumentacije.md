@@ -11,3 +11,5 @@
 | 0.8   | Odrađeni ostali dijagrami                    | Leonardo Klišanić | 10.1.2025.  |
 | 0.9   | Napravljena sekcija zaključak i budući rad   | Fani Jurak        | 10.1.2025.  |
 | 0.10  | Napravljeno ispitivanje programskog rješenja | Fani Jurak        | 20.1.2025.  | 
+| 0.11  | Izmijenjena baza podataka zbog usklađivanja  | Katarina Bubalo   | 20.1.2025.  | 
+
