@@ -84,6 +84,13 @@
 # Plan rada
 
 <img src="images/RadNaProjGanttSlikaDokumentacija.png">
+Prvi dio
+
+<br>
+
+<img src="images/Gatogram.png">
+
+Drugi dio
 
 <br>
 <br>
@@ -123,17 +130,25 @@
 
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+<img src="changes/Commits over time.png" style="margin: 5px">
+<img src="changes/mvukoja&apos;s Commits.png" width=45% style="margin: 5px">
+<img src="changes/antoniosimic&apos;s Commits.png" width=45% style="margin: 5px">
+<img src="changes/bglavina&apos;s Commits.png" width=45% style="margin: 5px">
+<img src="changes/fanijj&apos;s Commits.png" width=45% style="margin: 5px">
+<img src="changes/malesevicluka&apos;s Commits.png" width=45% style="margin: 5px">
+<img src="changes/LeonardoKlisanic&apos;s Commits.png" width=45% style="margin: 5px">
+<img src="changes/katarinabubalo&apos;s Commits.png" width=45% style="margin: 5px">
 
 <br>
 
 # Ključni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+* Jedan od glavnih izazova je bio razvoj sa nepoznatim razvojnim sučeljima i servisima koji usporavaju napredak, ali je sveukupno pozitivan izazov jer se puno može naučiti radeći u nepoznatom. Riješenje na ovaj izazov nije komplicirao, ali je teško; trebalo je samo kontinuirano raditi.
 
+* Drugi izazov je bio raspodjela poslova koju smo dobro i brzo odradili, pa nam nije stvorila veliki problem. 
+
+* Treći izazov je bilo spajanje različitih komponenti u jednu povezanu cjelinu. Ovaj izazov se pojavljuje u svakom razvoju, ali odradili smo ga bez velikih poteškoća.
+
+
+Ovaj projekt je bio dobar pogled u stvarna radna okruženja i emulirao je određene probleme koji se mogu naći u njima, od timskog rada do projekta. Pomoću ovog projekta smo si uvećali iskustva koja će nam biti potrebna na budućim poslovima, ali i drugim obavezama koje ćemo susretati.
 
