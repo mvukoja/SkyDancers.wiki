@@ -115,7 +115,7 @@
 | Izradu aplikacije                        | 30 sati         | 0 sati          | 12 sati    | 17 sati        | 35 sati       | 1 sat             | 9 sati       |
 | Izrada početne stranice                  | 10 sati         | 0 sati          | 12 sati    | 12 sati        | 5 sati       | 0 sati            | 12 sati      |
 | Izrada baze podataka                     | 1 sat           | 8 sati          | 12 sati    | 12 sati        | 1 sat       | 0 sati            | 12 sati      |
-| Spajanje s bazom podataka                | 2 sata          | 2 sat           | 2 sata     | 2 sata         | 4 sata        | 0 sata            | 2 sata       |
+| Spajanje s bazom podataka                | 2 sata          | 2 sata           | 2 sata     | 2 sata         | 4 sata        | 0 sata            | 2 sata       |
 | Izrada prezentacije                      | 0 sati          | 5 sati          | 1 sat      | 1 sat          | 0 sati         | 0 sati            | 1 sat        |
 
 
