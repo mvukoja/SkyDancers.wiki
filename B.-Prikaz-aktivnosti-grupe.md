@@ -84,8 +84,10 @@
 # Plan rada
 
 <img src="images/RadNaProjGanttSlikaDokumentacija.png">
+
 Prvi dio
 
+<br>
 <br>
 
 <img src="images/Gatogram.png">
