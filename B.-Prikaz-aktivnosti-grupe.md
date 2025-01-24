@@ -145,7 +145,7 @@ Drugi dio
 
 # Ključni izazovi i rješenja
 
-* Jedan od glavnih izazova je bio razvoj sa nepoznatim razvojnim sučeljima i servisima koji usporavaju napredak, ali je sveukupno pozitivan izazov jer se puno može naučiti radeći u nepoznatom. Riješenje na ovaj izazov nije komplicirao, ali je teško; trebalo je samo kontinuirano raditi.
+* Jedan od glavnih izazova je bio razvoj s nepoznatim razvojnim sučeljima i servisima koji usporavaju napredak, ali je sveukupno pozitivan izazov jer se puno može naučiti radeći u nepoznatom. Rješenje na ovaj izazov nije komplicirano, ali je zahtjevno; trebalo je samo kontinuirano raditi.
 
 * Drugi izazov je bio raspodjela poslova koju smo dobro i brzo odradili, pa nam nije stvorila veliki problem. 
 
