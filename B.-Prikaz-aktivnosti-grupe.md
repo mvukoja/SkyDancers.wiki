@@ -132,14 +132,15 @@ Drugi dio
 
 # Dijagram pregleda promjena 
 
-<img src="changes/Commits over time.png" style="margin: 5px">
+![Commits over time](https://github.com/user-attachments/assets/d6d635b6-d8e5-427c-98ee-a40631a16f67)
 <img src="changes/mvukoja&apos;s Commits.png" width=45% style="margin: 5px">
 <img src="changes/antoniosimic&apos;s Commits.png" width=45% style="margin: 5px">
 <img src="changes/bglavina&apos;s Commits.png" width=45% style="margin: 5px">
 <img src="changes/fanijj&apos;s Commits.png" width=45% style="margin: 5px">
 <img src="changes/malesevicluka&apos;s Commits.png" width=45% style="margin: 5px">
 <img src="changes/LeonardoKlisanic&apos;s Commits.png" width=45% style="margin: 5px">
-<img src="changes/katarinabubalo&apos;s Commits.png" width=45% style="margin: 5px">
+![katarinabubalo's Commits](https://github.com/user-attachments/assets/4881dbea-5098-441d-ace9-8343b8ff2dc1)
+
 
 <br>
 
