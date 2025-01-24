@@ -132,7 +132,7 @@ Drugi dio
 
 # Dijagram pregleda promjena 
 
-![Commits over time](https://github.com/user-attachments/assets/d6d635b6-d8e5-427c-98ee-a40631a16f67)
+<img src="changes/Commits over time.png" style="margin: 5px">
 <img src="changes/mvukoja&apos;s Commits.png" width=45% style="margin: 5px">
 <img src="changes/antoniosimic&apos;s Commits.png" width=45% style="margin: 5px">
 <img src="changes/bglavina&apos;s Commits.png" width=45% style="margin: 5px">
