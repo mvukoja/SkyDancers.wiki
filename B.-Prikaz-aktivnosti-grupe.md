@@ -139,6 +139,7 @@ Drugi dio
 <img src="changes/fanijj&apos;s Commits.png" width=45% style="margin: 5px">
 <img src="changes/malesevicluka&apos;s Commits.png" width=45% style="margin: 5px">
 <img src="changes/LeonardoKlisanic&apos;s Commits.png" width=45% style="margin: 5px">
+<img src="changes/katarinabubalo&apos;s Commits.png" width=45% style="margin: 5px">
 
 
 
