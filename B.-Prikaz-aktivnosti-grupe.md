@@ -110,7 +110,7 @@ Drugi dio
 | Opis ostalih zahtjeva                    | 1 sat           | 1 sat           | 12 sati    | 1 sat       | 1 sat       | 2 sata            | 2 sata      |
 | Arhitektura i dizajn sustava             | 0 sati          | 5 sati          | 11 sati    | 3 sata        | 0 sati       | 1 sat             | 10 sati      |
 | Baza podataka                            | 0 sati          | 10 sati         | 0 sati    | 0 sati         | 0 sati       | 0 sati            | 5 sati      |
-| Dijagram razreda                         | 0 sati          | 0 sati          | 5 sati    | 5 sati        | 0 sati       | 0 sati            | 2 sata      |
+| Dijagram razreda                         | 0 sati          | 0 sati          | 5 sati    | 6 sati        | 0 sati       | 0 sati            | 2 sata      |
 | Dijagram stanja                          | 0 sati          | 0 sati          | 5 sati    | 0 sati        | 0 sati       | 5 sati            | 0 sati      |
 | Dijagram aktivnosti                      | 0 sati          | 0 sati          | 3 sati    | 0 sati        | 0 sati       | 3 sata            | 0 sati      |
 | Dijagram komponenti                      | 0 sati          | 0 sati          | 3 sati    | 0 sati        | 0 sati       | 4 sata            | 1 sat      |
@@ -121,7 +121,7 @@ Drugi dio
 | Dnevnik sastajanja                       | 0 sati          | 0 sati          | 1 sati     | 0 sati         | 0 sati       | 1 sat             | 1 sat       |
 | Zaključak i budući rad                   | 0 sati          | 0 sati          | 3 sati     | 0 sati         | 0 sati       | 0 sati            | 0 sati       |
 | Popis literature                         | 0 sati          | 0 sati          | 0 sati     | 0 sati         | 0 sati       | 0 sati            | 0 sati       |
-| Izradu aplikacije                        | 30 sati         | 0 sati          | 1 sati    | 15 sati        | 35 sati       | 1 sat             | 50 sati       |
+| Izradu aplikacije                        | 30 sati         | 0 sati          | 1 sati    | 18 sati        | 35 sati       | 1 sat             | 50 sati       |
 | Izrada početne stranice                  | 10 sati         | 0 sati          | 1 sati    | 0 sati        | 5 sati       | 0 sati            | 10 sati      |
 | Izrada baze podataka                     | 1 sat           | 8 sati          | 0 sati    | 0 sati        | 1 sat       | 0 sati            | 5 sati      |
 | Spajanje s bazom podataka                | 2 sata          | 2 sata           | 2 sata     | 2 sata         | 4 sata        | 0 sata            | 5 sati       |
